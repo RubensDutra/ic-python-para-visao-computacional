@@ -15,16 +15,17 @@ Matplotlib e Seaborn são usados para visualizar imagens, desenhar bounding boxe
 
 | Aula | Tópico | Biblioteca | Status |
 |---|---|---|---|
-| 3.1 | Visualizar imagens e bounding boxes | Matplotlib | 🔲 Pendente |
-| 3.2 | Curvas de treinamento (loss e accuracy) | Matplotlib | 🔲 Pendente |
-| 3.3 | Avaliação do modelo — matriz de confusão e precision-recall | Seaborn | 🔲 Pendente |
-| Projeto integrador | Dashboard completo de resultados | Matplotlib + Seaborn | 🔲 Pendente |
+| 3.1 | Visualizar imagens e bounding boxes | Matplotlib | ✅ Concluída |
+| 3.2 | Curvas de treinamento (loss e accuracy) | Matplotlib | ✅ Concluída |
+| 3.3 | Avaliação do modelo — matriz de confusão e precision-recall | Seaborn | ✅ Concluída |
+| Projeto integrador | Relatório visual de um voo de fiscalização | Matplotlib + Seaborn | ✅ Concluído |
 
 ## Estrutura
 
 ```
-bloco3-matplotlib/
+bloco3-matplotlib-seaborn/
 ├── aulas/
 ├── exercicios/
+├── projeto-integrador/
 └── README.md
 ```
